@@ -10,4 +10,4 @@ _2017-09-???_
 
 _2017-07-22_
 
-...
+ * First documented release
